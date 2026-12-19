@@ -8,6 +8,7 @@ group :jekyll_plugins do
   gem 'jekyll-gist'
   gem 'jekyll-paginate'
   gem 'jemoji'
+  gem 'jekyll-theme-chirpy'
 end
 
 gem 'kramdown', '>= 2.5'
