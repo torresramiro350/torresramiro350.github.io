@@ -1,0 +1,12 @@
+/* Keep the homepage profile name on one line */
+.resume-biography h1 {
+  white-space: nowrap;
+}
+
+/* Two-column layout: scale the name to fit its column.
+   shortcut: tuned to the current name and font, retune if either changes */
+@media (min-width: 768px) {
+  .resume-biography h1 {
+    font-size: min(2.05rem, calc(2.75vw - 3px));
+  }
+}
